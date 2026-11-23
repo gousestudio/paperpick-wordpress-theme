@@ -1,4 +1,4 @@
-# Paperpick WordPress Blog Theme
+# PaperPick WordPress Blog Theme
 ## License
 This project is licensed under the MIT License. 
 
